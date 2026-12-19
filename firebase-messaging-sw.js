@@ -12,7 +12,7 @@ firebase.initializeApp({
   appId: "1:424456077951:web:6683d11e9b0174459bb54a"
 });
 
-const APP_URL = "https://boulbabadabbaghi2020-create.github.io/QMS/";
+const APP_URL = "https://qms-tunisie.github.io/QMS/";
 
 // [تحديث] النسخة الجديدة من هذا الملف تعمل فوراً بعد رفعها، دون انتظار إغلاق كل نوافذ الموقع
 self.addEventListener("install", () => self.skipWaiting());
@@ -57,7 +57,7 @@ self.addEventListener("notificationclick", (event) => {
   event.waitUntil(
     clients.matchAll({ type: "window", includeUncontrolled: true }).then((clientList) => {
       for (const client of clientList) {
-        if (client.url.includes("boulbabadabbaghi2020-create.github.io/QMS") && "focus" in client) {
+        if (client.url.includes("qms-tunisie.github.io/QMS") && "focus" in client) {
           return client.focus();
         }
       }
