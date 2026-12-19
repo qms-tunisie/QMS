@@ -1,4 +1,4 @@
-/* POSTE EL AMAL - Firebase Cloud Messaging Service Worker */
+/* QMS - Firebase Cloud Messaging Service Worker */
 importScripts("https://www.gstatic.com/firebasejs/10.12.2/firebase-app-compat.js");
 importScripts("https://www.gstatic.com/firebasejs/10.12.2/firebase-messaging-compat.js");
 
@@ -30,7 +30,7 @@ messaging.onBackgroundMessage((payload) => {
   const type = String(d.type || "prep").toLowerCase();
   const isTurn = (type === "turn" || type === "called");
 
-  return self.registration.showNotification(d.title || "بريد حي الأمل", {
+  return self.registration.showNotification(d.title || "مكتب البريد", {
     body: d.body || "",
     icon: d.icon || "icon-192.png",
     badge: "badge-96.png",
